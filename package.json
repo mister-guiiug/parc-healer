@@ -1,0 +1,19 @@
+{
+  "name": "parc-healer",
+  "private": true,
+  "type": "module",
+  "description": "Self-healing agent for mister-guiiug parc apps: reads parc MCP, opens remediation on GitHub.",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "agent-sdk dev",
+    "validate": "agent-sdk validate --dir ."
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.7.3",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "6.0.3"
+  }
+}
