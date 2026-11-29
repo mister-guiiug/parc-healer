@@ -9,11 +9,11 @@
     "validate": "agent-sdk validate --dir ."
   },
   "dependencies": {
-    "@grok/agent-sdk": "^0.7.3",
+    "@grok/agent-sdk": "^0.7.4",
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "@types/node": "^22.14.0",
+    "@types/node": "^26.6.11",
     "typescript": "6.0.3"
   }
 }
