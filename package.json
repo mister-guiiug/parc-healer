@@ -15,5 +15,9 @@
   "devDependencies": {
     "@types/node": "^26.6.11",
     "typescript": "6.0.3"
+  },
+  "overrides": {
+    "minimatch": "^11.0.10",
+    "@opentelemetry/core": "^2.12.1"
   }
 }
