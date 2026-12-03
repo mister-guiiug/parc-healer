@@ -9,7 +9,7 @@
     "validate": "agent-sdk validate --dir ."
   },
   "dependencies": {
-    "@grok/agent-sdk": "^0.7.4",
+    "@grok/agent-sdk": "^0.7.6",
     "zod": "^4.6.5"
   },
   "devDependencies": {
